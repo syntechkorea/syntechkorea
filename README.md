@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm Taewoo (`syntechkorea`)
+# Hello 👋, I'm Taewoo (`syntechkorea`)
 
 **Full-Stack · AI/LLM Engineering · Bio-AX Builder**  
 *Turning ideas into running software — from Web & Cloud to LLM Agents and Bio-AX Digital Twins.*
