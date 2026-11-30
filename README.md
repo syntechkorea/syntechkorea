@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/banner.jpg" alt="Bio-AX Banner" width="100%" />
+
 # Hello 👋, I'm Taewoo (`syntechkorea`)
 
 **Full-Stack · AI/LLM Engineering · Bio-AX Builder**  
