@@ -79,6 +79,15 @@
 
 ---
 
+## 🎓 Education & Experience
+
+![SK AX](https://img.shields.io/badge/SK_AX-SK_AI_Leader_Academy_%28SKALA%29-EA002C?style=for-the-badge&labelColor=1F2937)
+![KBIOHealth](https://img.shields.io/badge/KBIOHealth-AI_Drug_Discovery_Team-C8102E?style=for-the-badge&labelColor=004C97)
+<br />
+![KIOST](https://img.shields.io/badge/KIOST-Marine_Bio_Research-005BAC?style=for-the-badge&labelColor=1F2937)
+![PKNU](https://img.shields.io/badge/PKNU-Aquatic_Life_Medicine-003876?style=for-the-badge&labelColor=1F2937)
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
