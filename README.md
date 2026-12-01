@@ -90,8 +90,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=syntechkorea&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syntechkorea&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="170" src="./assets/github-stats.svg" alt="GitHub Stats" />
+<img height="170" src="./assets/top-langs.svg" alt="Top Languages" />
 
 <br />
 
