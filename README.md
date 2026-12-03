@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.jpg" alt="Bio-AX Banner" width="100%" />
 
-# Welcome 🎉 to my GitHub! 
+#  🎉 Welcome to my GitHub! 🎉
 # I'm Taewoo. (`syntechkorea`)
 
 **Full-Stack · AI/LLM Engineering · Bio-AX Builder**  
