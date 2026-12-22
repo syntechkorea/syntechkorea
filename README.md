@@ -19,19 +19,19 @@
 
 - 🔭 Currently building **[Interval](https://intervalapp.life)** — a spaced-repetition study & productivity web app (`Vue 3` + `FastAPI` + `PostgreSQL` + `Docker / GitOps`)
 - 🤖 Engineering **LLM & Agent Systems** — `LangChain`, `LangGraph`, `Agentic RAG`, `Spring AI`, `MCP`, `sLLM Fine-Tuning (QLoRA/PEFT)`, and `AIOps / Model Serving`
-- 🧬 Applying **Software & AI Engineering to Bio-AX** — building reproducible pipelines and simulation tools for bioprocess digital twins and multi-omics analysis
+- 🧬 Applying **Data Science & Bio-AI to Medicine** — clinical survival analysis (`NHANES`, `CKD`), foundation-model workflows (`CellGemma`, `AlphaFold`, `AlphaGenome`), and `CAR-T` / antibody / peptide drug design
 - 💡 Philosophy: *"Gratitude is the key to happiness."*
 
 ---
 
-## 🧬 Bio-AX & Computational Biology Focus
+## 🧬 Clinical Data Science & Bio-AI Focus
 
 | Track | Focus Areas |
 | :--- | :--- |
-| **Bio-AX Digital Twin** | Biopharmaceutical process development, CHO cell culture & genome-scale metabolic modeling (`GEM / FBA`), PAT & digital-twin-driven biomanufacturing |
-| **scRNA-seq & NGS Repertoire** | Single-cell transcriptomics (`scRNA-seq`), immune/antibody repertoire sequencing (`BCR / TCR NGS`), and NGS bioinformatics pipelines |
-| **Multi-Omics Analysis** | Cross-layer integration of transcriptomics, proteomics, and metabolomics for biological insight & process optimization |
-| **AI Protein Design** | Generative AI for *de novo* protein & peptide design, structure prediction (`AlphaFold`), and in-silico screening workflows |
+| **Clinical & Survival Analytics** | Medical cohort modeling & survival analysis (`NHANES`, `CKD-EPI`, Cox PH, `XGBoost` / `RSF`, `SHAP`) for prognostic risk stratification |
+| **Bio-AI Foundation Models** | Applied workflows using **CellGemma** (single-cell modeling), **AlphaFold** (3D structure prediction), and **AlphaGenome** (genomic regulation & variant analysis) |
+| **CAR-T & Antibody Engineering** | Computational design & optimization for `CAR-T` therapies and therapeutic antibodies (`BCR / TCR` repertoire, antigen-binding & developability) |
+| **Peptide Drug Design** | AI-driven *de novo* peptide generation, target-binding screening, and in-silico property optimization |
 
 ---
 
